@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevPulse - AI-Powered GitHub Pull Request Reviewer
 
 <p align="center">
@@ -486,3 +487,26 @@ Full Stack Developer | AI Engineer | Vibe Coder
 \<p align="center">
 &#x20; ⭐ If you find DevPulse useful, consider giving the repository a star!
 \</p>
+=======
+# DevPulse — AI Code Review Assistant
+
+Production-ready monorepo for **DevPulse**, an AI-powered pull request and code review assistant.
+
+## Monorepo Structure
+
+| Directory | Responsibility |
+| --- | --- |
+| `apps/web` | Next.js frontend (pages, layouts, components, frontend API clients) |
+| `apps/api` | Express backend (controllers, routes, middleware, business logic) |
+| `packages/shared` | Shared TypeScript types, Zod schemas, constants |
+| `services/ai-review` | AI prompts, LLM clients, diff parsing and chunking |
+| `prisma` | Database schema and migrations |
+| `infrastructure` | Docker and deployment configuration |
+| `docs` | Architecture and technical documentation |
+| `tests` | Integration tests and shared test fixtures |
+
+## Boundary Rules
+
+- Do not put AI prompts in Express controllers (`apps/api`). Keep all prompt templates and LLM calls inside `services/ai-review`.
+- Do not duplicate API request schemas or shared types between `apps/web` and `apps/api`. Define them once in `packages/shared`.
+>>>>>>> e2432f1 (Folder structure created)
