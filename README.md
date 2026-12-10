@@ -1,4 +1,4 @@
-# DevPulse — AI-Powered GitHub Pull Request Reviewer
+# DevPulse - AI-Powered GitHub Pull Request Reviewer
 
 <p align="center">
   <strong>Ship Better Code. Catch Bugs Earlier. Review Smarter with AI.</strong>
