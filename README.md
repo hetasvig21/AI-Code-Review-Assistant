@@ -1,14 +1,12 @@
 # DevPulse — AI-Powered GitHub Pull Request Reviewer
 
-\<p align="center">
-&#x20; \<strong>Ship Better Code. Catch Bugs Earlier. Review Smarter with AI.\</strong>
-\</p>
+<p align="center">
+  <strong>Ship Better Code. Catch Bugs Earlier. Review Smarter with AI.</strong>
+</p>
 
-\<p align="center">   An intelligent GitHub Pull Request review platform that uses Large Language Models (LLMs) to analyze code changes, detect potential bugs, identify code smells, and deliver actionable code improvement suggestions. \</p>
+<p align="center">   An intelligent GitHub Pull Request review platform that uses Large Language Models (LLMs) to analyze code changes, detect potential bugs, identify code smells, and deliver actionable code improvement suggestions. </p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript](https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Next.js-Frontend-black?logo=next.js](https://img.shields.io/badge/Next.js-Frontend-black?logo=next.js)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-green?logo=node.js](https://img.shields.io/badge/Node.js-Backend-green?logo=node.js)" alt="Node.js" />   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)" alt="PostgreSQL" />   \<img src="[https://img.shields.io/badge/AI-Powered-purple](https://img.shields.io/badge/AI-Powered-purple)" alt="AI Powered" />   \<img src="[https://img.shields.io/badge/License-MIT-yellow.svg](https://img.shields.io/badge/License-MIT-yellow.svg)" alt="MIT License" /> \</p>
-
----
+<p align="center">   <img src="https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript" alt="TypeScript" />   <img src="https://img.shields.io/badge/Next.js-Frontend-black?logo=next.js" alt="Next.js" />   <img src="https://img.shields.io/badge/Node.js-Backend-green?logo=node.js" alt="Node.js" />   <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql" alt="PostgreSQL" />   <img src="https://img.shields.io/badge/AI-Powered-purple" alt="AI Powered" />   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License" /> </p>
 
 ## Overview
 
